@@ -3,7 +3,8 @@
   "package": "com.kebab.visualkeybinds.mixin",
   "compatibilityLevel": "JAVA_25",
   "client": [
-    "HudMixin"
+    "HudMixin",
+    "KeyMappingAccessor"
   ],
   "injectors": {
     "defaultRequire": 1

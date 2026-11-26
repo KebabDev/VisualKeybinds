@@ -1,5 +1,6 @@
 package com.kebab.visualkeybinds.mixin;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
@@ -32,7 +33,12 @@ public abstract class HudMixin {
         int top = graphics.guiHeight() - 20;
 
         for (int slot = 0; slot < 9; slot++) {
-            Component label = hotbarKeybinds[slot].getTranslatedKeyMessage();
+            KeyMapping keybind = hotbarKeybinds[slot];
+            Component translatedLabel = keybind.getTranslatedKeyMessage();
+            InputConstants.Key boundKey = ((KeyMappingAccessor) keybind).visualkeybinds$getBoundKey();
+            Component label = boundKey.getType() == InputConstants.Type.MOUSE
+                    ? Component.literal("M" + boundKey.getValue()).withStyle(translatedLabel.getStyle())
+                    : translatedLabel;
             int labelWidth = font.width(label);
             if (labelWidth == 0) {
                 continue;

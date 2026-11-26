@@ -10,4 +10,4 @@ Requires JDK 25 and Gradle 9.7.1 or newer. Targets Minecraft Java Edition 26.3 a
 gradle build
 ```
 
-The mod jar is written to `build/libs/visualkeybinds-1.0.0.jar`.
+The mod jar is written to `build/libs/visualkeybinds-1.0.1.jar`.
