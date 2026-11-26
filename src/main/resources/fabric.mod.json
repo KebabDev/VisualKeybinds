@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "visualkeybinds",
+  "version": "${version}",
+  "name": "VisualKeybinds",
+  "description": "Displays the assigned keybind on each hotbar slot and updates automatically when keybinds change.",
+  "icon": "assets/visualkeybinds/icon.png",
+  "authors": ["KebabDev"],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/betterkeybinds"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["visualkeybinds.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}
