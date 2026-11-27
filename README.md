@@ -1,5 +1,7 @@
 # VisualKeybinds
 
+<img align="right" width="128" src="src/main/resources/assets/visualkeybinds/icon.png" alt="VisualKeybinds icon">
+
 A lightweight client-side Fabric mod that shows the currently assigned keybind on every hotbar slot. Labels update automatically when the player changes keybinds.
 
 ## Build
